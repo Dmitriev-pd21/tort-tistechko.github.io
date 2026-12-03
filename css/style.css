@@ -1,6 +1,4 @@
 
-/* ЗАГАЛЬНІ СТИЛІ */
-
 * {
     box-sizing: border-box;
 }
@@ -19,8 +17,6 @@ body {
 }
 
 
-/* ЗАГОЛОВОК */
-
 .header {
     text-align: center;
     margin-bottom: 25px;
@@ -38,14 +34,10 @@ body {
 }
 
 
-/* ПРИХОВУЄМО RADIO */
-
 .catalog > input[type="radio"] {
     display: none;
 }
 
-
-/* ФІЛЬТРИ */
 
 .filters {
     display: grid;
@@ -73,8 +65,6 @@ body {
 }
 
 
-/* АКТИВНИЙ ФІЛЬТР */
-
 #all:checked ~ .filters label[for="all"],
 #pie:checked ~ .filters label[for="pie"],
 #pastry:checked ~ .filters label[for="pastry"],
@@ -85,8 +75,6 @@ body {
     border-color: #9ba9b5;
 }
 
-
-/* ФІЛЬТР КАЛОРІЙНОСТІ */
 
 .calorie-filter {
     display: flex;
@@ -106,16 +94,12 @@ body {
 }
 
 
-/* ГАЛЕРЕЯ */
-
 .gallery {
     display: grid;
     grid-template-columns: 1fr;
     gap: 18px;
 }
 
-
-/* КАРТКИ */
 
 .recipe {
     overflow: hidden;
@@ -158,15 +142,11 @@ body {
 }
 
 
-/* ПРИХОВУЄМО ІНФОРМАЦІЮ НА ТЕЛЕФОНАХ */
-
 .recipe-info,
 .recipe .calories {
     display: none;
 }
 
-
-/* ФІЛЬТРАЦІЯ БЕЗ JAVASCRIPT */
 
 #pie:checked ~ .gallery .recipe:not(.pie) {
     display: none;
@@ -189,8 +169,6 @@ body {
 }
 
 
-/* ФУТЕР ДЛЯ МОБІЛЬНИХ */
-
 .footer {
     display: flex;
     flex-direction: column;
@@ -206,8 +184,6 @@ body {
     margin: 3px;
 }
 
-
-/* ПЛАНШЕТИ: 730–1200 PX */
 
 @media screen and (min-width: 730px) {
 
@@ -261,8 +237,6 @@ body {
 
 }
 
-
-/* КОМП'ЮТЕР: БІЛЬШЕ 1200 PX */
 
 @media screen and (min-width: 1201px) {
 
